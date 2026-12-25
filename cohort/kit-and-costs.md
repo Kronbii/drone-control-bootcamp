@@ -45,7 +45,7 @@ totals always add up; edit the CSV, not the tables.
 | Bearings | 608 (8 x 22 x 7 mm) | 2 | 0.8-2 | skateboard bearings |
 | Plywood | 18 mm: base 400 x 250 mm, two uprights 320 x 80 mm | 1 | 5-10 |  |
 | Fasteners | M3 bolts and nuts, wood screws (share of an assortment) | 1 | 2-4 |  |
-| 3D-printing filament | PETG/PLA, about 350 g (blocks, coupler, brackets, mounts, 8 guard segments) | 1 | 6-9 | at 17-25 USD per kg |
+| 3D-printing filament | PETG/PLA, about 350 g (blocks, coupler, brackets, mounts, 8 guard segments and spokes) | 1 | 6-9 | at 17-25 USD per kg |
 | Safety cage | 12 mm welded mesh about 2 m2, 25 x 25 mm timber strips 8 m, staples (900 x 450 x 600 mm) | 1 | 14-25 | props-on work happens inside it |
 | G-clamps | two 100 mm clamps | 2 | 5-8 | skip if the space has them |
 

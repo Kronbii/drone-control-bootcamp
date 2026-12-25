@@ -34,7 +34,7 @@ Prices, the shared items and cohort totals are in
 | 2 | Stops | Rubber door stops or dense foam blocks | Under the beam ends, so the beam stops at about ±30°. |
 | 2 | CG adjusters | M6 x 60 mm bolts with 4-6 nuts each | Hang below the beam, 30 mm either side of the axle. |
 | 1 | Cage | 12 mm welded mesh (about 2 m²) on a 25 x 25 mm timber frame (about 8 m), 900 x 450 x 600 mm, open bottom | All props-on work happens inside it; it must clear the guards at ±30°. |
-| - | Fasteners | M3 bolts/nuts, 4 mm wood screws, cable ties | |
+| - | Fasteners | M3 bolts/nuts, 4 mm wood screws, cable ties | The guards take 24 M3 x 16 bolts with lock-nuts, and 8 M3 washers. |
 
 ## 3D-printed parts (optional but recommended)
 
@@ -48,7 +48,8 @@ spinning parts) or PLA per rig.
 | 1 | `pot_bracket` | a bent metal strip |
 | 2 | `motor_mount` | a wooden block and hose clamps |
 | 1 | `imu_mount` | double-sided foam tape on the beam |
-| 8 | `prop_guard_segment` (2 per guard with spoke) | nothing: guards are part of the safety chain |
+| 8 | `prop_guard_segment` (4 per guard) | nothing: guards are part of the safety chain |
+| 8 | `prop_guard_spoke` (4 per guard) | nothing: they hold the ring level with the propeller |
 
 ## What not to use
 

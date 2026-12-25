@@ -17,6 +17,12 @@ def _load(name):
     return mod
 
 
+def test_rig_parts_fit_the_build():
+    # the STL files against the sizes in hardware/rig/build.md (no OpenSCAD needed)
+    results = _load("check_rig_fit").measure()
+    assert results and [text for ok, text in results if not ok] == []
+
+
 def test_serial_logger_records_what_the_port_returns(tmp_path):
     pytest.importorskip("serial")
     out = tmp_path / "log.csv"

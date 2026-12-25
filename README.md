@@ -79,7 +79,7 @@ quiz and a slide deck.
 | [`solutions/notebooks/`](solutions/notebooks/) | the same notebooks with solutions |
 | [`arduino/`](arduino/) | 8 lab sketches for Uno/Nano using easyPID 1.1.0; shared headers in `arduino/common/` |
 | [`src/bootcamp/`](src/bootcamp/) | Python package: easyPID port, plants, rig model, attitude filters, minimal quadrotor, FDI helpers, capstone tests, auto-checks |
-| [`hardware/rig/`](hardware/rig/) | rig BOM, build guide, wiring, safety rules, 6 parametric OpenSCAD parts with rendered STLs |
+| [`hardware/rig/`](hardware/rig/) | rig BOM, build guide, wiring, safety rules, 7 parametric OpenSCAD parts with rendered STLs |
 | [`slides/`](slides/) | 7 Marp decks with prebuilt PDFs |
 | [`instructor/`](instructor/) | session plans with timings, common mistakes, safe lab practice, quiz keys |
 | [`cohort/`](cohort/) | recruitment, prerequisites, timeline, assessment rubric, certificate criteria, kit and costs, pilot plan, feedback forms |
