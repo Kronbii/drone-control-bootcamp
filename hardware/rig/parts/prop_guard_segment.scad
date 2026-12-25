@@ -1,37 +1,36 @@
-// prop_guard_segment.scad -- one quarter of a ring guard around a 10-inch propeller.
-// Print four per motor (eight per rig) and bolt them together at the tabs; two spokes
-// (spoke = true) bolt to the motor mount. A guard does not make a spinning prop safe:
-// the mesh cage, the e-stop and the rules in safety.md do. It stops casual contact and
-// keeps a loose prop blade from flying out sideways.
+// prop_guard_segment.scad -- one quarter of the ring guard around a 10-inch propeller.
+// Print four per motor (eight per rig), flat on the bed. The flanges at the ends bolt the
+// quarters into a ring; the hole in the middle of each quarter bolts it to a
+// prop_guard_spoke, which holds the ring level with the propeller. A guard does not make a
+// spinning prop safe: the mesh cage, the e-stop and the rules in safety.md do. It stops
+// casual contact and keeps a loose prop blade from flying out sideways.
 include <common.scad>
 
-prop_d    = 254;      // 10 inch
-clearance = 12;       // radial gap between prop tips and the ring
-ring_h    = 18;       // ring height
-ring_t    = 3;        // ring thickness
-spoke     = true;     // add a spoke to the motor mount on this segment
+flange_t = 4;      // one flange; an M3 x 16 bolt goes through two
+flange_w = 10;     // how far the flanges stand out from the ring
+joint    = 0.15;   // left off each end, so that four quarters close without forcing
 
-r_in = prop_d / 2 + clearance;
-
-module tab() {
+// flange at the end on the x axis: outside the ring, bolt along y (across the joint)
+module flange() {
   difference() {
-    cube([ring_t * 3, 10, ring_h], center = true);
-    rotate([0, 90, 0]) cylinder(d = m3, h = 20, center = true);
+    translate([ring_r_in + 1, 0, 0]) cube([ring_t - 1 + flange_w, flange_t, ring_h]);
+    translate([ring_r_out + 5.5, -1, ring_h / 2]) rotate([-90, 0, 0])
+      cylinder(d = m3, h = flange_t + 2);
   }
 }
 
-union() {
-  // quarter ring
-  rotate_extrude(angle = 90, $fn = 160)
-    translate([r_in, 0]) square([ring_t, ring_h]);
-  // joining tabs at both ends
-  translate([r_in + ring_t / 2, 5, ring_h / 2]) tab();
-  rotate([0, 0, 90]) translate([r_in + ring_t / 2, -5, ring_h / 2]) tab();
-  // spoke from the ring to the motor mount (bolts to the mount's corner)
-  if (spoke)
-    rotate([0, 0, 45]) translate([30, -5, 0])
-      difference() {
-        cube([r_in - 30 + 1, 10, 4]);
-        translate([5, 5, -1]) cylinder(d = m3, h = 6);
-      }
+difference() {
+  union() {
+    // render(): without it OpenSCAD's quick preview leaves the ring out
+    render() rotate_extrude(angle = 90, $fn = 160)
+      translate([ring_r_in, 0]) square([ring_t, ring_h]);
+    flange();
+    mirror([1, -1, 0]) flange();
+  }
+  // the gap at both joints
+  translate([0, -1, -1]) cube([ring_r_out + flange_w + 1, 1 + joint, ring_h + 2]);
+  translate([-1, 0, -1]) cube([1 + joint, ring_r_out + flange_w + 1, ring_h + 2]);
+  // bolt to the spoke, radial, in the middle of the quarter
+  rotate([0, 0, 45]) translate([ring_r_in - 1, 0, ring_h / 2]) rotate([0, 90, 0])
+    cylinder(d = m3, h = ring_t + 2);
 }

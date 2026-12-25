@@ -18,7 +18,7 @@ axle,team,Axle hardware,"M8 threaded rod 150 mm, 6 nuts, washers",1,1,2,local ha
 bearings,team,Bearings,608 (8 x 22 x 7 mm),2,0.4,1,online or local,skateboard bearings
 wood,team,Plywood,"18 mm: base 400 x 250 mm, two uprights 320 x 80 mm",1,5,10,local carpentry offcuts,
 fasteners,team,Fasteners,"M3 bolts and nuts, wood screws (share of an assortment)",1,2,4,local hardware store,
-printing,team,3D-printing filament,"PETG/PLA, about 350 g (blocks, coupler, brackets, mounts, 8 guard segments)",1,6,9,Space² printers,at 17-25 USD per kg
+printing,team,3D-printing filament,"PETG/PLA, about 350 g (blocks, coupler, brackets, mounts, 8 guard segments and spokes)",1,6,9,Space² printers,at 17-25 USD per kg
 cage,team,Safety cage,"12 mm welded mesh about 2 m2, 25 x 25 mm timber strips 8 m, staples (900 x 450 x 600 mm)",1,14,25,local hardware store,props-on work happens inside it
 clamps,team,G-clamps,two 100 mm clamps,2,2.5,4,local hardware store,skip if the space has them
 glasses,shared,Safety glasses,one per student and instructor,20,1.5,3,online or local,mandatory when props are on

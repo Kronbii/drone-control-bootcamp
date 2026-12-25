@@ -12,6 +12,20 @@ m3          = 3.4;    // M3 clearance hole
 m3_nut      = 6.4;    // M3 nut across flats (+ clearance)
 wall        = 3.0;
 
+// Propeller and ring guard: motor_mount, prop_guard_spoke and prop_guard_segment share these.
+// prop_z is the height of the middle of the propeller's hub above the motor mount's plate.
+// MEASURE IT with your motor and prop adapter before printing the spokes: 34 is an
+// assumption (27 mm motor + 3 mm to the adapter's seat + half of an 8 mm hub).
+prop_d       = 254;   // 10 inch
+prop_z       = 34;
+prop_z_play  = 5;     // the ring can be bolted this much higher or lower
+guard_gap    = 12;    // radial gap between the prop tips and the ring
+ring_h       = 18;    // ring height, centred on the propeller
+ring_t       = 3;     // ring thickness
+guard_bolt_r = 35;    // motor axis to the bolt that holds a spoke on the motor mount
+ring_r_in    = prop_d / 2 + guard_gap;
+ring_r_out   = ring_r_in + ring_t;
+
 $fn = 64;
 
 // rounded rectangle plate, centred in x/y, sitting on z = 0
